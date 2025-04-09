@@ -1,6 +1,4 @@
-Welcome to the OBGYNPrompt2025 wiki!
-
-# Welcome to the Health IT Influencer Prompt-a-Thon!
+# Welcome to the OBGYNPrompt2025 wiki!
 
 Today we have 3 exercises for teams, showcasing different capabilities of Generative AI for Health IT Influences: 
 
