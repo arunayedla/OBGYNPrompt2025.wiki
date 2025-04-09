@@ -2,7 +2,7 @@
 
 Today we have 3 exercises for teams, showcasing different capabilities of Generative AI for Health IT Influences: 
 
-* **Clinical** - H&P notes and ED Case Summaries  [Link to first case](https://github.com/yina/hi-promptathon/wiki)
+* **Clinical** - H&P notes and ED Case Summaries  [Link to first case](https://github.com/arunayedla/OBGYNPrompt2025/wiki/Example-Exercise-2)
 
 * **Analytics with Epic Signal data** - dive into Epic Signal data to learn how providers are making use of Epic
 
