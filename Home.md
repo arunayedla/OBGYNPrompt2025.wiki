@@ -1,6 +1,6 @@
-# Welcome to the OBGYNPrompt2025 wiki!
+# Welcome to the NYU OBGYN Prompt-A-Thon 2025!
 
-Today we have 3 exercises for teams, showcasing different capabilities of Generative AI for Health IT Influences: 
+We created multiple exercises, showcasing different capabilities of Generative AI for OBGYNs: 
 
 * **Clinical** - H&P notes and ED Case Summaries  [Link to first case](https://github.com/arunayedla/OBGYNPrompt2025/wiki/Example-Exercise-2)
 
