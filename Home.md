@@ -1,6 +1,6 @@
 # Welcome to the NYU OBGYN Prompt-A-Thon 2025!
 
-We created multiple exercises, showcasing different capabilities of Generative AI for OBGYNs: 
+We created multiple exercises, showcasing different capabilities of Generative AI for OBGYNs.  Explore each of the examples and test pre-established prompts. Feel free to test the limits! 
 
 * **Clinical** - H&P notes and ED Case Summaries  [Link to first case](https://github.com/arunayedla/OBGYNPrompt2025/wiki/Example-Exercise-2)
 
