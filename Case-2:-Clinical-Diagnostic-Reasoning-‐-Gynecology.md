@@ -1,0 +1,1 @@
+Case 2: Clinical Diagnostic Reasoning - Gynecology 
