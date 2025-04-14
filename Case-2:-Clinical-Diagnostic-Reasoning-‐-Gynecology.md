@@ -19,38 +19,27 @@ Three days prior to admission to the hospital, the patient experienced a particu
 The patient has presented to the ED three times in the last month with similar symptoms. Each time, her hemoglobin levels were slightly low, but she was not anemic. She has no other associated symptoms such as fever, pain, or weight loss. 
 
 Past Medical History: 
-
-Prolactinoma, diagnosed in her early 30s, treated with medication, currently in remission 
-
-Thyroid abnormality, diagnosed in her early 30s, managed with medication, currently euthyroid 
+- Prolactinoma, diagnosed in her early 30s, treated with medication, currently in remission 
+- Thyroid abnormality, diagnosed in her early 30s, managed with medication, currently euthyroid 
 
 Past Surgical History: 
-
-Right knee replacement about five years ago 
+- Right knee replacement about five years ago 
 
 Medications: 
-
-Levothyroxine 75 mcg daily 
-
-Cabergoline .5 mg twice a week (previously for prolactinoma, currently discontinued) 
+- Levothyroxine 75 mcg daily 
+- Cabergoline .5 mg twice a week (previously for prolactinoma, currently discontinued) 
 
 Allergies: 
-
-Penicillin (rash in childhood, no anaphylaxis) 
+- Penicillin (rash in childhood, no anaphylaxis) 
 
 Social History: 
-
-Parent of two young children and has a demanding job working in finance 
-
-Smokes half a pack of cigarettes a day 
-
-One alcoholic beverage after work daily 
-
-No other drugs 
+- Parent of two young children and has a demanding job working in finance 
+- Smokes half a pack of cigarettes a day 
+- One alcoholic beverage after work daily 
+- No other drugs 
 
 Family History: 
-
-Mother had a history of heavy menstrual bleeding and underwent a hysterectomy in her 50s 
+- Mother had a history of heavy menstrual bleeding and underwent a hysterectomy in her 50s 
 
 On admission, the patient had a normal blood pressure and no localizing findings on the physical exam. A pelvic ultrasound showed a normal-sized uterus with no fibroids or other abnormalities. Her hemoglobin was slightly low, but within the normal range for her. Thyroid function tests were within normal limits. 
 ```
