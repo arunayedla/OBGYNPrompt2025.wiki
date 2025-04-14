@@ -2,13 +2,20 @@
 
 We created multiple exercises, showcasing different capabilities of Generative AI for OBGYNs.  Explore each of the examples and test pre-established prompts. Feel free to test the limits! 
 
-* **Case 1: Clinical Diagnostic Reasoning** ‐ [Obstetrics Case](https://github.com/arunayedla/OBGYNPrompt2025/wiki/Case-1:-Clinical-Diagnostic-Reasoning-%E2%80%90-Obstetrics)
-  
-* **Clinical** - H&P notes and ED Case Summaries  [Link to first case](https://github.com/arunayedla/OBGYNPrompt2025/wiki/Example-Exercise-2)
+* **Case 1** Clinical: Diagnostic Reasoning - [Obstetrics Case](https://github.com/arunayedla/OBGYNPrompt2025/wiki/Case-1:-Clinical-Diagnostic-Reasoning-%E2%80%90-Obstetrics)
 
-* **Analytics with Epic Signal data** - dive into Epic Signal data to learn how providers are making use of Epic
+* **Case 2** Clinical: Diagnostic Reasoning - [Gynecology Case](https://github.com/arunayedla/OBGYNPrompt2025/wiki/Case-2:-Clinical-Diagnostic-Reasoning-%E2%80%90-Gynecology)
 
-* **Education** - review Epic documentation (Quick Wins) and create tip sheets based on these guides 
+* **Case 3** Clinical: Patient Communication of Diagnostic Uncertainty ‐ [Pregnancy of Unknown Location Case](https://github.com/arunayedla/OBGYNPrompt2025/wiki/Case-3:-Patient-Communication-of-Diagnostic-Uncertainty-%E2%80%90-Pregnancy-of-Unknown-Location)
+
+* **Case 4** Clinical: [Ultrasound Imaging Case](https://github.com/arunayedla/OBGYNPrompt2025/wiki/Case-4:-Ultrasound-Imaging)
+
+* **Case 5:** Research: [Statistics Case](https://github.com/arunayedla/OBGYNPrompt2025/wiki/Case-5-:-Research-Statistics)
+
+* **Case 6:** Education: [Creating Clinical Summary for Resident Learning vs. Patient Counseling Case](https://github.com/arunayedla/OBGYNPrompt2025/wiki/Case-6:-Creating-Clinical-Summary-for-Resident-Learning-vs.-Patient-Counseling)
+
+* **Case 7:** Education: [Simulation Case/Mock Oral](https://github.com/arunayedla/OBGYNPrompt2025/wiki/Case-7:-Simulation-Case-Mock-Oral)
+
 
 To get started, please go to [chat.openai.com](https://chat.openai.com)
 
