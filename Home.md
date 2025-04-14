@@ -2,6 +2,8 @@
 
 We created multiple exercises, showcasing different capabilities of Generative AI for OBGYNs.  Explore each of the examples and test pre-established prompts. Feel free to test the limits! 
 
+* **Case 1: Clinical Diagnostic Reasoning** ‐ [Obstetrics Case](https://github.com/arunayedla/OBGYNPrompt2025/wiki/Case-1:-Clinical-Diagnostic-Reasoning-%E2%80%90-Obstetrics)
+  
 * **Clinical** - H&P notes and ED Case Summaries  [Link to first case](https://github.com/arunayedla/OBGYNPrompt2025/wiki/Example-Exercise-2)
 
 * **Analytics with Epic Signal data** - dive into Epic Signal data to learn how providers are making use of Epic
