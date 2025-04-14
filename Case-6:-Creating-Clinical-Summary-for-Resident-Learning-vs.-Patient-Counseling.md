@@ -1,0 +1,1 @@
+Case 6: Creating Clinical Summary for Resident Learning vs. Patient Counseling
