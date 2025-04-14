@@ -12,7 +12,7 @@ Below are prompts and a clinical case for you to practice using AI to assist you
 ## Sample text to use in your prompt. Copy and paste this into the prompt you write in the GPT:
 
 ```
-You are an obstetrician-gynecologist on the inpatient wards in the hospital and for the past few days have been caring for a 50-year-old woman, D. Michaels, with a past medical history of a prolactinoma and thyroid abnormality who presented with abnormal uterine bleeding characterized by heavy menstrual cycles. The patient describes the bleeding as significantly heavier than her usual periods, with large clots and soaking through a pad every hour. She also reports feeling fatigued and lightheaded. 
+You are an gynecologist on the inpatient wards in the hospital and for the past few days have been caring for a 50-year-old woman, D. Michaels, with a past medical history of a prolactinoma and thyroid abnormality who presented with abnormal uterine bleeding characterized by heavy menstrual cycles. The patient describes the bleeding as significantly heavier than her usual periods, with large clots and soaking through a pad every hour. She also reports feeling fatigued and lightheaded.
 
 Three days prior to admission to the hospital, the patient experienced a particularly heavy episode of bleeding while at work, which led her to seek medical attention. A week ago, she had a similar episode while at home, which she managed with bed rest and increased fluid intake. 
 
