@@ -1,4 +1,4 @@
-## 🗣️ Example Tasks to Practice Verbalizing Hysterectomy Steps (Mock Oral Exam)
+## Example Tasks to Practice Verbalizing Hysterectomy Steps (Mock Oral Exam)
 
 | **Type**               | **Task**                                                                                   | **Example Prompt or Speaking Cue**                                                                                                                              |
 |------------------------|--------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
