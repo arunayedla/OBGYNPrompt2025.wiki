@@ -1,6 +1,6 @@
 # Welcome to the NYU OBGYN Prompt-A-Thon 2025!
 
-To get started, please go to [chat.openai.com](https://chat.openai.com)
+To get started, please go to [chat.openai.com](https://chat.openai.com).  Link to NYU Langone GPT Studio [nyugpt.nyumc.org](https://nyugpt.nyumc.org). 
 
 We created multiple exercises, showcasing different capabilities of Generative AI for OBGYNs.  Explore each of the examples and test pre-established prompts. Feel free to test the limits! 
 
