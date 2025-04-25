@@ -20,7 +20,7 @@ We created multiple exercises, showcasing different capabilities of Generative A
 
 **Get started by:**
 * Using the links at the top of this page to open the Public ChatGPT
-* Click on a theme to the left to view the instructions and sample text. All of the prompts and sample text included here are safe to use in either our private or a public Generative AI tool.
+* Click on a theme to view the instructions and sample text. All of the prompts and sample text included here are safe to use in a public Generative AI tool.
 * Using the sample text, create a prompt and submit it to ChatGPT
 * Discuss your results. Did the AI do what you wanted? Was it accurate? Complete? What prompting strategies produce better results?
 
