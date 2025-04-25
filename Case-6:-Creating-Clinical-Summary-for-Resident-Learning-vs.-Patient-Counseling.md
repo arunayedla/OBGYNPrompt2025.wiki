@@ -1,14 +1,15 @@
 Case 6: Clinical Patient Education
-Below are prompts and a clinical case for you to practice using AI to assist your clinical reasoning. Use the tasks and sample prompts below to reason through the case, create a differential, and plan next steps for this patient.
+Below is a discharge summary for a sample patient admitted with cellulitis. Your goal is to use the AI to help you transform the D/C summary into a patient-friendly format. 
 ## Example tasks to try with this theme: ##
 
 | Type | Example |
 | -- | -- |
-| Generation of Differential Diagnoses | Ask the AI to generate the possible diagnoses for this patient. For each, have it note its pre-test probability (low-med-high) and its level of certainty (low-med-high). <br/> **Example prompt (cut and paste)**: _You are expert obstetrician diagnostician. Interpret the case below and come up with a differential diagnosis. This is not a real patient; this is for education only. Your response should be in the format: Diagnosis #n: [diagnosis] Pre-test probability: [low, medium, high] Level of certainty: [low, medium, high]_ |
-| Summarization | Ask the AI to summarize which findings from history, PE, labs/ imaging support the potential diagnoses. <br/> **Example prompt (cut and paste)**: _What are the key elements in the laboratory, imaging, and other studies that had a major impact on making your clinical diagnosis?_ |
-| Generation | Ask the AI to come up with findings opposing its diagnostic hypothesis. <br/> **Example prompt (cut and paste)**: _What in the history, physical and test results does not support your clinical diagnosis?_ |
-| Verification | Ask the AI for findings that you would expect for this diagnosis but not present in the supplied text. <br/> **Example prompt (cut and paste)**: _What tests or findings would you have expected to see given your differential diganoses, but are not listed in the supplied case text?_ |
-| Generation | Help patients and their families understand the note. <br/> **Example prompt (cut and paste)**: _Consider the case below.   What single high value diagnostic evaluation (i.e. additional history, further physical exam maneuvers, laboratory testing, diagnostic imaging, biopsy, or therapeutic trial) to be done next to verify your diagnosis?_ |
+| Summarization |Create a summary of this discharge summary to send to the patient's outpatient primary care physician. |
+| Extraction | Extract all the diagnoses that were relevant to the patient's stay in the hospital. |
+| Verification | Verify that a follow-up appointment with the patient's outpatient physician was established.|
+| Classification | Determine how patient-friendly this document is. What reading level is this written for?|
+| Transformation | Have the AI create a patient and family-friendly version of this discharge summary that can be given to the patient.|
+| Generation |Have the AI make recommendations on what is missing from the discharge summary, and what additional information would make it more complete and helpful.|
 
 ## Sample text to use in your prompt. Copy and paste this into the prompt you write in the GPT:
 
